@@ -1,0 +1,16 @@
+# Archivos de entorno (NO deben subirse)
+.env
+
+# Carpetas de compilación de Java/Maven
+target/
+
+# Archivos de proyecto de IntelliJ
+.idea/
+
+# Archivos de NetBeans
+nbproject/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
